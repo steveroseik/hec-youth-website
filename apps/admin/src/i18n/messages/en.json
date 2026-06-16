@@ -1,0 +1,7 @@
+{
+  "home": {
+    "eyebrow": "Admin panel",
+    "title": "Admin app scaffold",
+    "description": "The admin surface now has locale-aware routing and a workspace entry point for dashboard work."
+  }
+}

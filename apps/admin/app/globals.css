@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4efe6;
+  --foreground: #1d1711;
+  --panel: rgba(255, 255, 255, 0.88);
+  --accent: #175676;
+  --accent-strong: #0c3b52;
+  --border: rgba(29, 23, 17, 0.1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top right, rgba(23, 86, 118, 0.18), transparent 35%),
+    linear-gradient(180deg, #f9f6f1 0%, #f4efe6 100%);
+  color: var(--foreground);
+  font-family: "Segoe UI", "Noto Sans Arabic", system-ui, sans-serif;
+}

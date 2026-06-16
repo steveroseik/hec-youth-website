@@ -1,0 +1,23 @@
+{
+  "name": "hec-youth-website",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:checkin": "npm run dev --workspace @hec/checkin",
+    "dev:admin": "npm run dev --workspace @hec/admin",
+    "build:checkin": "npm run build --workspace @hec/checkin",
+    "build:admin": "npm run build --workspace @hec/admin",
+    "lint:checkin": "npm run lint --workspace @hec/checkin",
+    "lint:admin": "npm run lint --workspace @hec/admin",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}

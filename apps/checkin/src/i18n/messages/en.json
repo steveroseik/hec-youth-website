@@ -1,0 +1,25 @@
+{
+  "common": {
+    "language": "العربية",
+    "subtitle": "Youth meeting attendance check-in",
+    "switchToArabic": "العربية",
+    "switchToEnglish": "English"
+  },
+  "home": {
+    "eyebrow": "Check-in app",
+    "title": "Check-in app scaffold",
+    "description": "The public check-in app now has locale-aware routing and the shared structure needed for the attendance flow.",
+    "sessionCta": "Open sample session route",
+    "signupCta": "Open signup-only route"
+  },
+  "session": {
+    "title": "Session route",
+    "description": "This dynamic route is ready for the check-in state machine.",
+    "back": "Back"
+  },
+  "signup": {
+    "title": "Signup-only route",
+    "description": "This route is reserved for the register-without-attendance flow.",
+    "back": "Back"
+  }
+}
